@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OOP\\C#\\GeographyQuizGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2629AB98-1C7B-49E9-A54C-766C8E0E999D}|GeographyQuizGame\\GeographyQuizGame.csproj|d:\\oop\\c#\\geographyquizgame\\geographyquizgame\\controls\\playmode\\gameplaycontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2629AB98-1C7B-49E9-A54C-766C8E0E999D}|GeographyQuizGame\\GeographyQuizGame.csproj|solutionrelative:geographyquizgame\\controls\\playmode\\gameplaycontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2629AB98-1C7B-49E9-A54C-766C8E0E999D}|GeographyQuizGame\\GeographyQuizGame.csproj|d:\\oop\\c#\\geographyquizgame\\geographyquizgame\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2629AB98-1C7B-49E9-A54C-766C8E0E999D}|GeographyQuizGame\\GeographyQuizGame.csproj|solutionrelative:geographyquizgame\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2629AB98-1C7B-49E9-A54C-766C8E0E999D}|GeographyQuizGame\\GeographyQuizGame.csproj|d:\\oop\\c#\\geographyquizgame\\geographyquizgame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2629AB98-1C7B-49E9-A54C-766C8E0E999D}|GeographyQuizGame\\GeographyQuizGame.csproj|solutionrelative:geographyquizgame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2629AB98-1C7B-49E9-A54C-766C8E0E999D}|GeographyQuizGame\\GeographyQuizGame.csproj|d:\\oop\\c#\\geographyquizgame\\geographyquizgame\\controls\\createmode\\createmodecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2629AB98-1C7B-49E9-A54C-766C8E0E999D}|GeographyQuizGame\\GeographyQuizGame.csproj|solutionrelative:geographyquizgame\\controls\\createmode\\createmodecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameplayControl.cs",
+              "DocumentMoniker": "D:\\OOP\\C#\\GeographyQuizGame\\GeographyQuizGame\\Controls\\PlayMode\\GameplayControl.cs",
+              "RelativeDocumentMoniker": "GeographyQuizGame\\Controls\\PlayMode\\GameplayControl.cs",
+              "ToolTip": "D:\\OOP\\C#\\GeographyQuizGame\\GeographyQuizGame\\Controls\\PlayMode\\GameplayControl.cs",
+              "RelativeToolTip": "GeographyQuizGame\\Controls\\PlayMode\\GameplayControl.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAiwEgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T15:37:05.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "D:\\OOP\\C#\\GeographyQuizGame\\GeographyQuizGame\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "GeographyQuizGame\\Services\\DatabaseService.cs",
+              "ToolTip": "D:\\OOP\\C#\\GeographyQuizGame\\GeographyQuizGame\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "GeographyQuizGame\\Services\\DatabaseService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwBAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T18:47:25.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateModeControl.cs",
+              "DocumentMoniker": "D:\\OOP\\C#\\GeographyQuizGame\\GeographyQuizGame\\Controls\\CreateMode\\CreateModeControl.cs",
+              "RelativeDocumentMoniker": "GeographyQuizGame\\Controls\\CreateMode\\CreateModeControl.cs",
+              "ToolTip": "D:\\OOP\\C#\\GeographyQuizGame\\GeographyQuizGame\\Controls\\CreateMode\\CreateModeControl.cs",
+              "RelativeToolTip": "GeographyQuizGame\\Controls\\CreateMode\\CreateModeControl.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAgwAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T17:47:04.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\OOP\\C#\\GeographyQuizGame\\GeographyQuizGame\\Form1.cs",
+              "RelativeDocumentMoniker": "GeographyQuizGame\\Form1.cs",
+              "ToolTip": "D:\\OOP\\C#\\GeographyQuizGame\\GeographyQuizGame\\Form1.cs",
+              "RelativeToolTip": "GeographyQuizGame\\Form1.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwI8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T14:04:20.196Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
